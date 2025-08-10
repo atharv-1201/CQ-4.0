@@ -47,14 +47,14 @@ const Header = () => {
           {/* Header Section - Centered Navigation Only */}
           <header className="w-full p-4 md:p-6 bg-cover bg-no-repeat mix-blend-color-dodge flex-shrink-0">
             <div className="max-w-screen-2xl mx-auto flex justify-center items-center">
-              {/* Desktop Navigation - Centered */}
+              {/* Desktop Navigation - Centered - FIXED LINKS */}
               <nav className="hidden md:flex items-center space-x-8 lg:space-x-12">
                 <NavLink href="#header" className="text-[#ffcd84]">Home</NavLink>
                 <NavLink href="#about">About</NavLink>
                 <NavLink href="#timeline">Timeline</NavLink>
-                <NavLink href="#prize-pool">Prize Pool</NavLink>
+                <NavLink href="#prizepool">Prize Pool</NavLink>
                 <NavLink href="#sponsors">Sponsors</NavLink>
-                <NavLink href="#past-events">Past Events</NavLink>
+                <NavLink href="#pastevents">Past Events</NavLink>
               </nav>
               
               {/* Mobile Menu Button - Positioned to the right */}
@@ -68,16 +68,16 @@ const Header = () => {
             </div>
           </header>
 
-          {/* Mobile Navigation Menu */}
+          {/* Mobile Navigation Menu - FIXED LINKS */}
           {isMenuOpen && (
             <div className="md:hidden bg-[rgba(10,6,2,0.95)] p-6 absolute top-[72px] left-0 w-full z-50">
               <nav className="flex flex-col items-center space-y-6">
                 <NavLink href="#header" className="text-[#ffcd84] text-xl">Home</NavLink>
                 <NavLink href="#about" className="text-xl">About</NavLink>
                 <NavLink href="#timeline" className="text-xl">Timeline</NavLink>
-                <NavLink href="#prize-pool" className="text-xl">Prize Pool</NavLink>
+                <NavLink href="#prizepool" className="text-xl">Prize Pool</NavLink>
                 <NavLink href="#sponsors" className="text-xl">Sponsors</NavLink>
-                <NavLink href="#past-events" className="text-xl">Past Events</NavLink>
+                <NavLink href="#pastevents" className="text-xl">Past Events</NavLink>
               </nav>
             </div>
           )}

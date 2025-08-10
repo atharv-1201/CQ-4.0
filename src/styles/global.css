@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cinzel:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unifraktur+Maguntia&family=Simonetta:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Local Font Declarations - Exact match from working project */
+@font-face {
+  font-family: 'Sherlock_Press_Personal_Use';
+  src: url('../assets/fonts/SherlockPressPersonalUse.ttf') format('truetype'),
+       url('../assets/fonts/FontsFree-Net-Sherlock-Press-Personal-Use.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Unifraktur';
+  src: url('../assets/fonts/UnifrakturMaguntia-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Simonetta';
+  src: url('../assets/fonts/Simonetta-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+/* Timeline Sherlock Font from Timeline_CQ */
+@font-face {
+  font-family: 'Sherlock';
+  src: url('../assets/fonts/FontsFree-Net-Sherlock-Press-Personal-Use.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-sherlock-press {
+  font-family: 'Sherlock Press', serif;
+}
+
+
+.font-unifraktur {
+  font-family: 'Unifraktur Maguntia', serif;
+}
+
+.font-simonetta {
+  font-family: 'Simonetta', serif;
+}
+
+
+/* Sponsors golden gradient text */
+.sponsors-gradient-text {
+  background: linear-gradient(135deg, #FFE3AF 0%, #957B4A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+:root {
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background-color: #000;
+  color: #D4AF37;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD67D;
+}
+
+/* Container styles from working project */
+.main-container {
+  overflow: hidden;
+}
+
+.main-container,
+.main-container * {
+  box-sizing: border-box;
+}
+
+input,
+select,
+textarea,
+button {
+  outline: 0;
+}
+
+/* Remove section padding for header */
+section#header {
+  padding-top: 0 !important;
+}
+
+/* Keep section padding for other sections */
+section:not(#header) {
+  padding-top: 4rem;
+}
+
+
+
+
+
+
